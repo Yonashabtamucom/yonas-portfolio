@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yonas Habtamu - AI & Cybersecurity Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Fira+Code:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dark-theme">
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="scroll-bar"></div>
+    </div>
+    <div class="cursor-glow"></div>
+    <canvas id="particles-canvas"></canvas>
+    
+    <nav>
+        <div class="logo">Y<span>H</span></div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#featured">Case Study</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button id="recruiter-toggle" class="btn-outline recruiter-btn"><i class="fas fa-user-tie"></i> Recruiter Mode</button>
+            <button id="theme-toggle" class="btn-outline"><i class="fas fa-terminal"></i> Hacker Mode</button>
+        </div>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="hero">
+            <div class="hero-container fade-in">
+                <div class="hero-content">
+                    <p class="greeting">Hi, my name is</p>
+                    <h1 class="name">Yonas Habtamu.</h1>
+                    <h2 class="title type-wrap"><span class="typing-text"></span><span class="cursor">|</span></h2>
+                    <p class="tagline">I build intelligent systems to detect cyber threats and solve real-world problems.</p>
+                    <div class="cta-buttons">
+                        <a href="#projects" class="btn primary-btn">View Projects</a>
+                        <a href="#contact" class="btn secondary-btn">Contact Me</a>
+                    </div>
+                </div>
+                
+                <!-- Recruiter Mode Summary (Hidden by default) -->
+                <div id="recruiter-summary" class="recruiter-summary hidden">
+                    <div class="summary-card glass-card">
+                        <h3><i class="fas fa-clipboard-check"></i> Executive Summary</h3>
+                        <p class="availability"><i class="fas fa-circle-check" style="color: #64ffda;"></i> Available for Internships / Junior Roles</p>
+                        <div class="achievements">
+                            <h4>Key Achievements</h4>
+                            <ul>
+                                <li>Developed AI Intrusion Detection System (86% Accuracy)</li>
+                                <li>Intermediate in ML & Network Security</li>
+                            </ul>
+                        </div>
+                        <div class="skills-quick">
+                            <h4>Core Stack</h4>
+                            <div class="tech-stack"><span>Python</span><span>AWS</span><span>Linux</span></div>
+                        </div>
+                        <a href="Yonas_Habtamu_Resume.pdf" class="btn primary-btn download-resume" target="_blank"><i class="fas fa-download"></i> Download Resume</a>
+                    </div>
+                <div class="hero-image-container">
+                    <div class="image-glow"></div>
+                    <img src="profile.jpg" alt="Yonas Habtamu" class="profile-img">
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="fade-in">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content glass-card">
+                    <div class="about-text">
+                        <p>I am a dedicated Data Science and Cybersecurity student with a deep passion for developing robust and intelligent systems that solve real-world problems.</p>
+                        <p>My future goal is build secure the intersection ai system and cybersecurity.</p>
+                        
+                        <div class="learning-foundation">
+                            <h4>Learning Foundation:</h4>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Mathematics & Statistics</li>
+                                <li><i class="fas fa-check"></i> Intermediate Python</li>
+                                <li><i class="fas fa-check"></i> Machine Learning</li>
+                                <li><i class="fas fa-check"></i> Networking Basics</li>
+                                <li><i class="fas fa-check"></i> AWS Cloud</li>
+                                <li><i class="fas fa-check"></i> SQL & Linux</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="certifications" class="fade-in">
+            <div class="container">
+                <h2 class="section-title">Certifications</h2>
+                <div class="certification-card glass-card">
+                    <div class="cert-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <div class="cert-details">
+                        <h3>Artificial Intelligence Fundamentals Certificate</h3>
+                        <span class="issuer">Issued by: <strong>Udacity</strong></span>
+                        <p>"Completed Artificial Intelligence Fundamentals course from Udacity, gaining foundational knowledge in AI concepts, machine learning, and real-world applications."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="timeline" class="fade-in">
+            <div class="container">
+                <h2 class="section-title">Journey</h2>
+                <div class="timeline-container">
+                    <div class="timeline-item glass-card">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Learning & Foundation</h3>
+                            <p>Mastered core Data Science, Machine Learning, and Cybersecurity principles.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item glass-card">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Building & Experimenting</h3>
+                            <p>Developed practical AI applications like Intrusion Detection and Phishing analyzers.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item glass-card">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Future Goals</h3>
+                            <p>Aiming to innovate at the intersection of AI and Zero-Trust Architecture.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="featured" class="fade-in">
+            <div class="container">
+                <h2 class="section-title">Case Study: Network Defense</h2>
+                <div class="featured-project case-study glass-card">
+                    <div class="case-study-grid">
+                        <div class="featured-content">
+                            <h3>AI Network Intrusion Detection System</h3>
+                            <p class="featured-desc">An intelligent system trained on the robust UNSW-NB15 dataset designed to detect sophisticated network anomalies and intrusions with extremely high recall rates.</p>
+                            
+                            <div class="metrics-container">
+                                <div class="metric-card">
+                                    <span class="metric-value">~86%</span>
+                                    <span class="metric-label">Accuracy</span>
+                                </div>
+                                <div class="metric-card">
+                                    <span class="metric-value">High</span>
+                                    <span class="metric-label">Recall</span>
+                                </div>
+                            </div>
+
+                            <div class="why-it-matters">
+                                <h4><i class="fas fa-bolt"></i> Why this matters</h4>
+                                <p>In real-world enterprise environments, missing a zero-day exploit can cost millions. High recall ensures fewer false negatives, providing a proactive defense layer.</p>
+                            </div>
+
+                            <div class="tech-stack">
+                                <span>Python</span>
+                                <span>Deep Learning</span>
+                                <span>Cybersecurity</span>
+                                <span>TensorFlow</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Yonashabtamucom" target="_blank" class="github-link btn primary-btn"><i class="fab fa-github"></i> Source Code</a>
+                                <button class="btn secondary-btn" disabled><i class="fas fa-lock"></i> Enterprise Demo</button>
+                            </div>
+                        </div>
+                        <div class="architecture-diagram">
+                            <div class="diagram-placeholder">
+                                <i class="fas fa-network-wired"></i>
+                                <p>System Architecture Diagram</p>
+                                <span>(Model Pipeline & Traffic Flow)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="fade-in">
+            <div class="container">
+                <h2 class="section-title">Top Projects</h2>
+                
+                <div class="projects-grid top-projects-grid">
+                    <!-- 1. Phishing Detection ML -->
+                    <div class="project-card glass-card">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3>Phishing Detection ML</h3>
+                                <span class="accuracy-badge">89% Accuracy</span>
+                            </div>
+                            <p>Detects phishing URLs using ML and feature engineering.</p>
+                            <div class="tech-stack">
+                                <span>Python</span><span>Machine Learning</span>
+                            </div>
+                            <div class="project-links mt-auto" style="margin-top: auto; padding-top: 15px; border-top: 1px solid var(--card-border);">
+                                <a href="#" target="_blank" class="btn primary-btn btn-sm"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                                <a href="#" target="_blank" class="github-link"><i class="fab fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2. Cyber Job Scraper -->
+                    <div class="project-card glass-card">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3>Cyber Job Scraper <span style="font-size: 0.8rem; opacity: 0.7;">(CodeAlpha)</span></h3>
+                                <span class="accuracy-badge">92% Accuracy</span>
+                            </div>
+                            <p>Scrapes and analyzes cybersecurity job trends.</p>
+                            <div class="tech-stack">
+                                <span>Python</span><span>Data Analysis</span>
+                            </div>
+                            <div class="project-links mt-auto" style="margin-top: auto; padding-top: 15px; border-top: 1px solid var(--card-border);">
+                                <a href="#" target="_blank" class="btn primary-btn btn-sm"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                                <a href="#" target="_blank" class="github-link"><i class="fab fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 3. AI Student Dashboard -->
+                    <div class="project-card glass-card">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3>AI Student Dashboard</h3>
+                                <span class="accuracy-badge">73% Accuracy</span>
+                            </div>
+                            <p>Streamlit dashboard predicting student performance using xAPI-Edu-Data dataset.</p>
+                            <div class="tech-stack">
+                                <span>Streamlit</span><span>Python</span><span>ML</span>
+                            </div>
+                            <div class="project-links mt-auto" style="margin-top: auto; padding-top: 15px; border-top: 1px solid var(--card-border);">
+                                <a href="#" target="_blank" class="btn primary-btn btn-sm"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                                <a href="#" target="_blank" class="github-link"><i class="fab fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 4. AI Cyber NIDS -->
+                    <div class="project-card glass-card">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3>AI Cyber NIDS</h3>
+                                <span class="accuracy-badge">86% Accuracy</span>
+                            </div>
+                            <p>Intrusion detection system using Random Forest.</p>
+                            <div class="tech-stack">
+                                <span>Python</span><span>Random Forest</span>
+                            </div>
+                            <div class="project-links mt-auto" style="margin-top: auto; padding-top: 15px; border-top: 1px solid var(--card-border);">
+                                <a href="#" target="_blank" class="btn primary-btn btn-sm"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                                <a href="#" target="_blank" class="github-link"><i class="fab fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="extra-projects" class="fade-in">
+            <div class="container">
+                <h2 class="section-title" style="font-size: 1.8rem;">More Projects</h2>
+                <div class="extra-projects-grid">
+                    <div class="extra-card glass-card">
+                        <h4>Port Scanner</h4>
+                        <p>Python TCP/UDP scanner</p>
+                    </div>
+                    <div class="extra-card glass-card">
+                        <h4>Automated Web Tester</h4>
+                        <p>Selenium bot</p>
+                    </div>
+                    <div class="extra-card glass-card">
+                        <h4>YouTube Comment Analyzer</h4>
+                        <p>NLP + Sentiment Analysis</p>
+                    </div>
+                    <div class="extra-card glass-card">
+                        <h4>Car Safety Prediction</h4>
+                        <p>Random Forest (96%)</p>
+                    </div>
+                    <div class="extra-card glass-card">
+                        <h4>House Price Prediction</h4>
+                        <p>Regression models</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <section id="skills" class="fade-in">
+            <div class="container">
+                <h2 class="section-title">Skills</h2>
+                <div class="skills-container">
+                    <div class="skill glass-card">
+                        <i class="fab fa-python"></i>
+                        <span>Python</span>
+                    </div>
+                    <div class="skill glass-card">
+                        <i class="fas fa-brain"></i>
+                        <span>Machine Learning</span>
+                    </div>
+                    <div class="skill glass-card">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Cybersecurity</span>
+                    </div>
+                    <div class="skill glass-card">
+                        <i class="fas fa-network-wired"></i>
+                        <span>Networking</span>
+                    </div>
+                    <div class="skill glass-card">
+                        <i class="fab fa-aws"></i>
+                        <span>AWS</span>
+                    </div>
+                    <div class="skill glass-card">
+                        <i class="fab fa-linux"></i>
+                        <span>Linux</span>
+                    </div>
+                    <div class="skill glass-card">
+                        <i class="fas fa-database"></i>
+                        <span>SQL</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="current-work" class="fade-in">
+            <div class="container">
+                <div class="current-work-banner glass-card">
+                    <div class="pulse-indicator"></div>
+                    <div class="work-text">
+                        <h3>What I'm currently working on</h3>
+                        <p>Developing an automated penetration testing script using reinforcement learning.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="insights" class="fade-in">
+            <div class="container">
+                <div class="testimonials" style="max-width: 800px; margin: 0 auto; text-align: center;">
+                    <h2 class="section-title" style="font-size: 1.5rem; text-align: center;">Testimonials & Community</h2>
+                    <div class="testimonial-card glass-card">
+                        <p>"I build CyberHub social media for cybersecurity community"</p>
+                        <span>- Yonas Habtamu</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="fade-in">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="contact-text">I'm currently open to new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+                
+                <div class="contact-layout">
+                    <div class="contact-info-col">
+                        <a href="mailto:yonashabtamu709@gmail.com" class="contact-btn glass-card"><i class="fas fa-envelope"></i> Email</a>
+                        <a href="https://github.com/Yonashabtamucom" target="_blank" class="contact-btn glass-card"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="https://www.linkedin.com/in/yonas-habtamu-tasew-932871367" target="_blank" class="contact-btn glass-card"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                    </div>
+                    
+                    <form id="contact-form" class="contact-form glass-card">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn primary-btn hire-me-btn"><i class="fas fa-paper-plane"></i> Send Message / Hire Me</button>
+                        <div id="form-feedback" class="form-feedback"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="social-links">
+                <a href="https://github.com/Yonashabtamucom" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/yonas-habtamu-tasew-932871367" target="_blank"><i class="fab fa-linkedin"></i></a>
+            </div>
+            <p>&copy; 2026 Yonas Habtamu. Designed & Built with <i class="fas fa-heart"></i></p>
+        </div>
+    </footer>
+
+    <!-- Chatbot UI -->
+    <div class="chatbot-container">
+        <button id="chatbot-toggle" class="chatbot-toggle glass-card">
+            <i class="fas fa-robot"></i>
+        </button>
+        <div class="chatbot-window glass-card">
+            <div class="chatbot-header">
+                <h3><i class="fas fa-robot"></i> AI Assistant</h3>
+                <button id="chatbot-close"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="chatbot-messages" id="chatbot-messages">
+                <div class="message bot-message">
+                    Hi! I'm Yonas's AI assistant. Ask me about his <strong>skills</strong>, <strong>projects</strong>, or <strong>contact</strong> info!
+                </div>
+            </div>
+            <div class="chatbot-suggestions">
+                <button class="suggestion-btn">View Projects</button>
+                <button class="suggestion-btn">Skills</button>
+                <button class="suggestion-btn">Contact</button>
+            </div>
+            <div class="chatbot-input">
+                <input type="text" id="chat-input" placeholder="Type your message...">
+                <button id="chat-send"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
